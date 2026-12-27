@@ -1,0 +1,19 @@
+gate_number,gate_name,phase,description
+1,Portfolio Strategy & Ideation,STRATEGY,Market segment target and platform opportunity assessment.
+2,Business Case & Feasibility,STRATEGY,"Initial ROI calculation, target MSRP, and capital expenditure estimation."
+3,Program Charter & Kickoff,STRATEGY,Multidisciplinary team assignment and program charter execution.
+4,Product Concept & Styling Selection,DESIGN,Digital clay modeling and styling selection lock.
+5,Engineering BOM & Package Frozen,DESIGN,Packaging boundaries and initial structural BOM lock.
+6,Powertrain Performance Targets,PROPULSION,"Battery voltage, capacity, and range target signoffs."
+7,Supplier Sourcing Selection,SOURCING,Supplier RFP audit closures and sourcing contract execution.
+8,Sourcing Kickoff & Tooling Release,SOURCING,"Stamping tooling, casting, and injection mold releases."
+9,Concept Virtual Simulation Approval,DESIGN,"FEA structural stress, CFD aerodynamic drag, and thermal simulation signoff."
+10,Prototype Build Start,PROTOTYPE,Assembly of physical mule vehicles and test configurations.
+11,Track & Environmental Testing,PROTOTYPE,"Battery cycling chambers, track vibration, and cold/hot validation testing."
+12,Engineering Change Order Freeze,ENGINEERING,"Final design freeze, part revision locking, and regulatory safety certification."
+13,Manufacturing Line Assembly Prep,MANUFACTURING,Smart plant station sequencing and automated robotic cell programming.
+14,Quality Gate Audit & Fastening Signoff,MANUFACTURING,"Calibration of fastening systems, pneumatic torque baseline audits."
+15,Pre-Launch Marketing & Allocation,SALES,Dealer showroom pre-allocation and prospective web lead warm-up.
+16,Volume Start of Production (SOP),MANUFACTURING,"Standard operation start, full manufacturing line ramp, and VIN activation."
+17,Retail Delivery & App Telemetry,SALES,"Vehicle retail handover, loan finance contract start, and mobile app linking."
+18,Aftersales & Warranty Baseline,AFTERSALES,Review of first-month dealer repair claims and IoT diagnostic trouble codes.

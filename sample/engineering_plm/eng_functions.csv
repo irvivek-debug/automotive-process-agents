@@ -1,0 +1,21 @@
+function_id,program_id,name,domain,release_cadence_days,owner
+FN-001,PROG-001,OTA campaign gate 1,EE,90,Lena Fischer
+FN-002,PROG-004,OTA campaign gate 2,MECH,240,Aiko Saito
+FN-003,PROG-001,Lane keep 3,EE,90,Oliver Grant
+FN-004,PROG-002,Regen blending 4,EE,90,Lena Fischer
+FN-005,PROG-004,DC fast charge handshake 5,MECH,240,Marcus Bell
+FN-006,PROG-002,Torque vectoring 6,MECH,240,Priya Natarajan
+FN-007,PROG-003,Torque vectoring 7,MECH,240,Oliver Grant
+FN-008,PROG-001,DC fast charge handshake 8,EE,90,Lena Fischer
+FN-009,PROG-003,Cell balancing 9,MECH,240,Lena Fischer
+FN-010,PROG-002,Torque vectoring 10,EE,90,Sunita Iyer
+FN-011,PROG-001,Thermal pre-conditioning 11,SW,14,Priya Natarajan
+FN-012,PROG-002,OTA campaign gate 12,SW,14,Marcus Bell
+FN-013,PROG-002,Cell balancing 13,SW,14,Diego Alvarez
+FN-014,PROG-002,Torque vectoring 14,EE,90,Chen Wei
+FN-015,PROG-003,Door latch control 15,SW,14,Lena Fischer
+FN-016,PROG-002,DC fast charge handshake 16,SW,14,Sunita Iyer
+FN-017,PROG-004,Door latch control 17,SW,14,Marcus Bell
+FN-018,PROG-002,OTA campaign gate 18,MECH,240,Fatima Rahimi
+FN-019,PROG-004,OTA campaign gate 19,MECH,240,Marcus Bell
+FN-020,PROG-004,Regen blending 20,MECH,240,Chen Wei

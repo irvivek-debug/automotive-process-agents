@@ -1,0 +1,14 @@
+metric: money recovered from suppliers
+drivers:
+  - id: recovery_by_supplier
+    question: How much of what we claimed has each supplier paid back?
+    sql: sql/suppliers/recovery_by_supplier.sql
+    guard: Pending claims count as not recovered yet.
+  - id: strong_evidence_waiting
+    question: Which claims with strong evidence still have no answer?
+    sql: sql/suppliers/strong_evidence_waiting.sql
+    guard: This leaves out weak evidence and claims nobody pursued.
+  - id: late_shipments
+    question: Which shipments are late?
+    sql: sql/suppliers/late_shipments.sql
+    guard: Delay is what the carrier reported. It does not show whether the line was affected.

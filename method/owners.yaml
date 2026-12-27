@@ -1,0 +1,28 @@
+# Who owns each pack, and which results need a decision. A flag names the column and the test.
+warranty:
+  area: Warranty
+  role: Warranty manager
+  decisions:
+    claims_on_hold: {flag: {column: claim_count, op: ">", value: 0}, action: Review the held claims and pay or reject each one}
+suppliers:
+  area: Suppliers
+  role: Supplier quality manager
+  decisions:
+    strong_evidence_waiting: {flag: {column: open_amount, op: ">=", value: 1000}, action: Chase the supplier for an answer on these claims}
+    late_shipments: {flag: {column: delay_hours, op: ">=", value: 24}, action: Check line stock and decide whether to expedite}
+quality:
+  area: Quality
+  role: Plant quality manager
+  decisions:
+    failed_torque_then_claim: {flag: {column: claim_count, op: ">", value: 0}, action: Inspect these vehicles and check the station's tool}
+engineering:
+  area: Engineering
+  role: Change control lead
+  decisions:
+    repeat_failures: {flag: {column: rpn, op: ">=", value: 100}, action: Record the lesson and review the current design}
+    unresolved_change_impacts: {flag: {column: unresolved_impacts, op: ">", value: 0}, action: Name an owner for each affected part}
+vehicles:
+  area: Vehicles in the field
+  role: Battery safety owner
+  decisions:
+    hot_battery_cells: {flag: {column: max_cell_temp_c, op: ">=", value: 60}, action: Contact the driver and book an inspection}

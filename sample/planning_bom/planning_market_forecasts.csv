@@ -1,0 +1,9 @@
+forecast_id,trim_id,region,projected_annual_volume,cannibalization_risk_score
+FOR-001,TRIM-001,North America,22000,0.11
+FOR-002,TRIM-002,North America,35000,0.05
+FOR-003,TRIM-003,Europe,15000,0.18
+FOR-004,TRIM-004,North America,28000,0.08
+FOR-005,TRIM-005,North America,18000,0.12
+FOR-006,TRIM-006,Europe,8000,0.25
+FOR-007,TRIM-007,Middle East,3500,0.35
+FOR-008,TRIM-008,Global Fleets,45000,0.02

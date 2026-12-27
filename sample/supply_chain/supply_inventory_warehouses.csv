@@ -1,0 +1,3 @@
+warehouse_id,name,city,country,max_pallet_capacity,current_pallets
+WH-DETROIT,Detroit Inbound Logistics Center,Detroit,USA,12000,4940
+WH-MUNICH,Munich Component Sourcing Hub,Munich,Germany,6000,2060

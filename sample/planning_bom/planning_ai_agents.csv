@@ -1,0 +1,9 @@
+agent_id,name,phase,maturity_level,description,last_status
+AGT-01,Regulatory Conformance Engine,Project Kick Off,L1,Automated verification of regional emission standards and safety compliance requirements.,IDLE
+AGT-02,Strategic Cost Modeler,Project Kick Off,L2,Predictive cost estimation for vehicle bills of materials based on global supplier pricing trends.,IDLE
+AGT-03,Procurement Synergy Finder,Engineering,L2,Sourcing optimizer that scans global supplier networks to identify cost synergy and alternative logistics routings.,INTERVENTION_EXECUTED
+AGT-04,Safety Traceability Watchdog,Engineering,L2,Continuous monitoring of component specifications and assembly line fastening data for safety compliance.,INTERVENTION_EXECUTED
+AGT-05,Failure Root Cause Predictor,Validation,L2,Bayesian diagnostics engine correlating vehicle road telemetry with manufacturing fastening torque logs to predict field failures.,INTERVENTION_EXECUTED
+AGT-06,Autonomous Assembly Optimizer,Validation,L3,Closed-loop system adjusting robotic workcell speed and diagnostic testing frequency based on real-time torque deviations.,IDLE
+AGT-07,Connected Thermal Twin Agent,Production & Controls,L3,Autonomous virtual twin of active vehicles triggering live OTA cooling patches and charging parameter adjustments on heat anomalies.,IDLE
+AGT-08,Warranty Claim Auditor,Production & Controls,L2,"LLM-driven claim auditor verifying workshop orders, telemetry logs, and manufacturing histories to detect claim fraud or recall targets.",IDLE

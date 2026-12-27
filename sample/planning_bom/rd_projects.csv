@@ -1,0 +1,4 @@
+rd_project_id,name,lead_scientist,budget,stage
+RD-001,Next-Gen Cathode Anode Layer Stability,Dr. Helen Vance,3500000.0,PHASE_3_STRESS
+RD-002,Solid-State Polymer Testing,Dr. Kenji Sato,6200000.0,PHASE_1_ELECTROCHEMICAL
+RD-003,Aerodynamic Underbody Boundary Layer Control,Dr. Claire Oswald,1800000.0,PHASE_4_WIND_TUNNEL

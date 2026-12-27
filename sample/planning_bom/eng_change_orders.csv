@@ -1,0 +1,21 @@
+eco_id,part_id,change_reason,author,release_date,safety_impact_score,approval_status
+ECO-001,PART-007,Upgrade cell structural isolation tabs to prevent high temperature thermal propagation.,Lead Designer Richards,2025-06-15,1.72,APPROVED
+ECO-002,PART-007,Upgrade cell structural isolation tabs to prevent high temperature thermal propagation.,Lead Designer Richards,2025-07-15,1.71,APPROVED
+ECO-003,PART-005,Upgrade cell structural isolation tabs to prevent high temperature thermal propagation.,Lead Designer Richards,2025-09-13,2.8,APPROVED
+ECO-004,PART-003,Upgrade cell structural isolation tabs to prevent high temperature thermal propagation.,Lead Designer Richards,2025-12-12,1.75,APPROVED
+ECO-100,PART-001,"Field failure mode FM-0001: thermal propagation after under-torqued module fastening (LINE-B, BATT-OCT-25B). Revise 75kWh Lithium-Iron Battery Pack.",Oliver Grant,2025-11-05,2.38,APPROVED
+ECO-101,PART-008,Field failure mode FM-0002: cooling loop inefficiency at inverter cold plate. Revise 800V Silicon Carbide Inverter.,Marcus Bell,2025-11-30,3.56,APPROVED
+ECO-102,PART-01857,Field failure mode FM-0003: hinge bushing wear causing door sag. Revise Roof Bow Assembly 263.,Chen Wei,2025-10-11,0.7,APPROVED
+ECO-103,PART-01895,Field failure mode FM-0004: resolver signal dropout above 9k rpm. Revise Resolver Assembly 991.,Aiko Saito,2025-11-15,2.81,APPROVED
+ECO-104,PART-01876,Field failure mode FM-0005: BMS state-of-charge drift after OTA. Revise ADAS Perception Stack Assembly 543.,Fatima Rahimi,2025-11-12,1.89,APPROVED
+ECO-105,PART-01771,Field failure mode FM-0006: thermal propagation between cells. Revise Cell Group Assembly 816.,Tomasz Wieczorek,2025-11-25,4.42,APPROVED
+ECO-106,PART-01725,Field failure mode FM-0007: resolver signal dropout above 9k rpm. Revise Stator Assembly 950.,Fatima Rahimi,2025-12-22,2.08,APPROVED
+ECO-107,PART-01273,Field failure mode FM-0008: heat pump compressor stall. Revise Valve Manifold Assembly 578.,Chen Wei,2025-11-21,3.72,APPROVED
+ECO-108,PART-01449,Field failure mode FM-0009: hinge bushing wear causing door sag. Revise Hinge Assembly Assembly 406.,Marcus Bell,2025-12-04,1.48,APPROVED
+ECO-109,PART-01227,Field failure mode FM-0010: flange bolt relaxation after thermal cycling. Revise Clip Assembly 156.,Chen Wei,2025-11-09,1.47,APPROVED
+ECO-110,PART-01905,Field failure mode FM-0011: weld seam fatigue at mount bracket. Revise Rear Subframe Assembly 441.,Fatima Rahimi,2025-11-08,3.28,APPROVED
+ECO-111,PART-01500,Field failure mode FM-0012: flange bolt relaxation after thermal cycling. Revise Flange Bolt M10 Assembly 567.,Marcus Bell,2025-12-14,2.78,APPROVED
+ECO-112,PART-01142,Field failure mode FM-0013: hinge bushing wear causing door sag. Revise Latch Assembly 492.,Priya Natarajan,2025-12-06,4.54,APPROVED
+ECO-113,PART-01712,Field failure mode FM-0014: coolant loop cavitation under high load. Revise Valve Manifold Assembly 455.,Sunita Iyer,2025-12-10,1.74,APPROVED
+ECO-114,PART-01761,Field failure mode FM-0015: hinge bushing wear causing door sag. Revise Latch Assembly 375.,Lena Fischer,2025-11-16,3.55,APPROVED
+ECO-115,PART-01352,Field failure mode FM-0016: flange bolt relaxation after thermal cycling. Revise Rivet Nut Assembly 176.,Tomasz Wieczorek,2025-10-18,1.02,APPROVED

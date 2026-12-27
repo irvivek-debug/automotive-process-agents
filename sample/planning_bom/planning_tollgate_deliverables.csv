@@ -1,0 +1,21 @@
+deliverable_id,milestone_id,name,owning_team_id,status,risk_level
+DEL-0001,MS-0001,Deliverable validation documentation for gate: Portfolio Strategy & Ideation,TEAM-01,COMPLETED,LOW
+DEL-0002,MS-0002,Deliverable validation documentation for gate: Business Case & Feasibility,TEAM-01,COMPLETED,LOW
+DEL-0003,MS-0003,Deliverable validation documentation for gate: Program Charter & Kickoff,TEAM-01,COMPLETED,LOW
+DEL-0004,MS-0004,Deliverable validation documentation for gate: Product Concept & Styling Selection,TEAM-03,COMPLETED,LOW
+DEL-0005,MS-0005,Deliverable validation documentation for gate: Engineering BOM & Package Frozen,TEAM-03,COMPLETED,LOW
+DEL-0006,MS-0006,Deliverable validation documentation for gate: Powertrain Performance Targets,TEAM-02,COMPLETED,LOW
+DEL-0007,MS-0007,Deliverable validation documentation for gate: Supplier Sourcing Selection,TEAM-04,COMPLETED,LOW
+DEL-0008,MS-0008,Deliverable validation documentation for gate: Sourcing Kickoff & Tooling Release,TEAM-04,COMPLETED,LOW
+DEL-0009,MS-0009,Deliverable validation documentation for gate: Concept Virtual Simulation Approval,TEAM-03,COMPLETED,LOW
+DEL-0010,MS-0010,Deliverable validation documentation for gate: Prototype Build Start,TEAM-05,COMPLETED,LOW
+DEL-0011,MS-0011,Deliverable validation documentation for gate: Track & Environmental Testing,TEAM-02,COMPLETED,LOW
+DEL-0012,MS-0012,Deliverable validation documentation for gate: Engineering Change Order Freeze,TEAM-03,COMPLETED,LOW
+DEL-0013,MS-0013,Deliverable validation documentation for gate: Manufacturing Line Assembly Prep,TEAM-05,COMPLETED,LOW
+DEL-0014,MS-0014,Deliverable validation documentation for gate: Quality Gate Audit & Fastening Signoff,TEAM-05,COMPLETED,LOW
+DEL-0015,MS-0015,Deliverable validation documentation for gate: Pre-Launch Marketing & Allocation,TEAM-04,PENDING,LOW
+DEL-0016,MS-0016,Deliverable validation documentation for gate: Portfolio Strategy & Ideation,TEAM-01,COMPLETED,LOW
+DEL-0017,MS-0017,Deliverable validation documentation for gate: Business Case & Feasibility,TEAM-01,COMPLETED,LOW
+DEL-0018,MS-0018,Deliverable validation documentation for gate: Program Charter & Kickoff,TEAM-01,COMPLETED,LOW
+DEL-0019,MS-0019,Deliverable validation documentation for gate: Product Concept & Styling Selection,TEAM-03,COMPLETED,LOW
+DEL-0020,MS-0020,Deliverable validation documentation for gate: Engineering BOM & Package Frozen,TEAM-03,COMPLETED,LOW

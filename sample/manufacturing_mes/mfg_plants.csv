@@ -1,0 +1,3 @@
+plant_id,name,city,country,annual_capacity_units
+PLANT-DET,Detroit Smart Assembly Center,Detroit,USA,150000
+PLANT-MUN,Munich Gigafactory,Munich,Germany,100000

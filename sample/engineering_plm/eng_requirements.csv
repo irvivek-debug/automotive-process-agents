@@ -1,0 +1,21 @@
+req_id,function_id,type,asil,regulation,market,text,status
+REQ-0001,FN-012,SAFETY,A,,,The OTA campaign gate 12 shall report lateral offset within specification under crash pulse.,APPROVED
+REQ-0002,FN-050,SAFETY,B,,,The DC fast charge handshake 50 shall report torque request within specification under crash pulse.,APPROVED
+REQ-0003,FN-038,SAFETY,QM,,,The Torque vectoring 38 shall limit latch state within specification under cold soak.,CHANGED
+REQ-0004,FN-049,FUNCTIONAL,,,,The Cell balancing 49 shall limit lateral offset within specification under cold soak.,APPROVED
+REQ-0005,FN-018,FUNCTIONAL,,,,The OTA campaign gate 18 shall maintain torque request within specification under fast charge.,CHANGED
+REQ-0006,FN-008,FUNCTIONAL,,,,The DC fast charge handshake 8 shall inhibit torque request within specification under crash pulse.,APPROVED
+REQ-0007,FN-009,SAFETY,A,,,The Cell balancing 9 shall achieve lateral offset within specification under highway load.,APPROVED
+REQ-0008,FN-002,SAFETY,B,,,The OTA campaign gate 2 shall achieve torque request within specification under crash pulse.,APPROVED
+REQ-0009,FN-056,FUNCTIONAL,,,,The Torque vectoring 56 shall report lateral offset within specification under crash pulse.,DRAFT
+REQ-0010,FN-028,REGULATORY,,FMVSS-305,NA,The Torque vectoring 28 shall inhibit latch state within specification under cold soak.,CHANGED
+REQ-0011,FN-037,FUNCTIONAL,,,,The OTA campaign gate 37 shall limit lateral offset within specification under fast charge.,APPROVED
+REQ-0012,FN-059,REGULATORY,,FMVSS-305,NA,The Lane keep 59 shall maintain latch state within specification under highway load.,APPROVED
+REQ-0013,FN-041,FUNCTIONAL,,,,The Lane keep 41 shall inhibit cell temperature within specification under crash pulse.,APPROVED
+REQ-0014,FN-016,SAFETY,C,,,The DC fast charge handshake 16 shall maintain latch state within specification under crash pulse.,DRAFT
+REQ-0015,FN-039,SAFETY,QM,,,The Lane keep 39 shall achieve lateral offset within specification under OTA transition.,APPROVED
+REQ-0016,FN-043,FUNCTIONAL,,,,The Cell balancing 43 shall inhibit torque request within specification under OTA transition.,APPROVED
+REQ-0017,FN-013,FUNCTIONAL,,,,The Cell balancing 13 shall report charge current within specification under crash pulse.,APPROVED
+REQ-0018,FN-039,SAFETY,QM,,,The Lane keep 39 shall report charge current within specification under cold soak.,CHANGED
+REQ-0019,FN-055,SAFETY,C,,,The Torque vectoring 55 shall limit lateral offset within specification under fast charge.,DRAFT
+REQ-0020,FN-034,FUNCTIONAL,,,,The Cabin climate 34 shall achieve torque request within specification under OTA transition.,APPROVED

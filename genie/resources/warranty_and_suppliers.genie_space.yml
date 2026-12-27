@@ -1,0 +1,82 @@
+resources:
+  genie_spaces:
+    warranty_and_suppliers:
+      title: Warranty and supplier recovery
+      description: Warranty claims, what they cost, and what suppliers have paid back. Made-up data.
+      warehouse_id: ${var.warehouse_id}
+      serialized_space:
+        version: 2
+        config:
+          sample_questions:
+          - id: 1f8336ff9e792687050a61548a43e156
+            question:
+            - What did warranty cost each month?
+          - id: 4f3ec2f004661e3091cbabad8b629f0c
+            question:
+            - Which failure codes cost the most?
+          - id: a0707532fd8b1438156f6b0f454feb64
+            question:
+            - How much have we recovered from each supplier?
+          - id: d5036fab4c5b8a2eed880038ed8aa513
+            question:
+            - What happened to vehicle 1NVA001DAE100000414?
+        data_sources:
+          tables:
+          - identifier: ${var.catalog}.${var.schema}.claim_facts
+          - identifier: ${var.catalog}.${var.schema}.recovery_facts
+          metric_views:
+          - identifier: ${var.catalog}.${var.schema}.supplier_recovery_metrics
+          - identifier: ${var.catalog}.${var.schema}.warranty_metrics
+        instructions:
+          text_instructions:
+          - id: 37d16b7149f6f33475504f9e645faaf8
+            content:
+            - 'The data is made up. Say so if someone asks whether it is real.
+
+              '
+            - 'Use warranty_metrics for claim counts and cost, and supplier_recovery_metrics for money claimed back.
+
+              '
+            - 'Recovery rate counts pending claims as not recovered yet. Say that when you give it.
+
+              '
+            - 'A held claim is not a rejected claim.
+
+              '
+            - 'You can read only. If someone asks you to pay, reject or send anything, point them to the open_proposals view.
+
+              '
+          example_question_sqls:
+          - id: fafa744ef23b50db4a7062de7ceb1fea
+            question:
+            - How much have we recovered from each supplier?
+            sql:
+            - SELECT supplier, MEASURE(claimed_amount) AS claimed, MEASURE(recovered_total) AS recovered, MEASURE(recovery_rate) AS recovery_rate
+              FROM ${var.catalog}.${var.schema}.supplier_recovery_metrics GROUP BY ALL ORDER BY claimed DESC
+          - id: ff6bb7ef4a4b409960a2da1e4226e970
+            question:
+            - Which failure codes cost the most?
+            sql:
+            - SELECT failure_code, MEASURE(claim_count) AS claims, MEASURE(claim_cost) AS cost FROM ${var.catalog}.${var.schema}.warranty_metrics
+              GROUP BY ALL ORDER BY cost DESC
+          sql_functions:
+          - id: 9ede7bdc2f3abe42a77140b97bd88e15
+            identifier: ${var.catalog}.${var.schema}.vehicle_history
+        benchmarks:
+          questions:
+          - id: 006f73c1b893b9781b5b491603919c90
+            question:
+            - Which failure codes cost the most?
+            answer:
+            - format: SQL
+              content:
+              - SELECT failure_code, MEASURE(claim_count) AS claims, MEASURE(claim_cost) AS cost FROM ${var.catalog}.${var.schema}.warranty_metrics
+                GROUP BY ALL ORDER BY cost DESC
+          - id: 81f81ed6cdbdea7cee0442ab100068a2
+            question:
+            - How much have we recovered from each supplier?
+            answer:
+            - format: SQL
+              content:
+              - SELECT supplier, MEASURE(claimed_amount) AS claimed, MEASURE(recovered_total) AS recovered, MEASURE(recovery_rate) AS recovery_rate
+                FROM ${var.catalog}.${var.schema}.supplier_recovery_metrics GROUP BY ALL ORDER BY claimed DESC

@@ -1,0 +1,21 @@
+run_id,part_id,solver,run_date,parameter_json,result_json,analyst,wall_clock_hours
+CAE-00001,PART-02439,NASTRAN,2023-12-18,"{""load_kN"":7.7,""material"":""DP600"",""mesh_mm"":8,""thickness_mm"":5.76}","{""max_stress_MPa"":346.4,""safety_factor"":2.21}",Oliver Grant,2.23
+CAE-00002,PART-02674,ABAQUS,2026-07-31,"{""load_kN"":34.0,""material"":""PBT"",""mesh_mm"":5,""thickness_mm"":3.17}","{""max_stress_MPa"":305.8,""safety_factor"":2.52}",Diego Alvarez,5.85
+CAE-00003,PART-03813,OPTISTRUCT,2025-06-25,"{""load_kN"":39.0,""material"":""Boron Steel"",""mesh_mm"":3,""thickness_mm"":5.08}","{""max_stress_MPa"":319.2,""safety_factor"":3.07}",Diego Alvarez,1.7
+CAE-00004,PART-01525,LS-DYNA,2025-08-24,"{""load_kN"":13.0,""material"":""AL7075"",""mesh_mm"":5,""thickness_mm"":4.73}","{""max_stress_MPa"":382.7,""safety_factor"":1.2}",Diego Alvarez,3.0
+CAE-00005,PART-03751,NASTRAN,2022-01-01,,"{""max_stress_MPa"":315.4,""safety_factor"":2.37}",Aiko Saito,3.25
+CAE-00006,PART-02236,LS-DYNA,2024-07-12,"{""load_kN"":20.1,""material"":""Boron Steel"",""mesh_mm"":3,""thickness_mm"":5.46}","{""max_stress_MPa"":382.5,""safety_factor"":1.99}",Chen Wei,2.61
+CAE-00007,PART-02004,STAR-CCM+,2022-04-05,,"{""dT_K"":27.3,""drag_cd"":0.238}",Sunita Iyer,6.39
+CAE-00008,PART-03160,OPTISTRUCT,2023-10-25,,"{""max_stress_MPa"":322.6,""safety_factor"":2.99}",Sunita Iyer,0.83
+CAE-00009,PART-01739,ABAQUS,2022-07-31,"{""load_kN"":57.8,""material"":""HSLA-340"",""mesh_mm"":8,""thickness_mm"":2.6}","{""max_stress_MPa"":302.5,""safety_factor"":1.86}",Aiko Saito,5.42
+CAE-00010,PART-02362,ABAQUS,2026-05-01,"{""load_kN"":40.4,""material"":""AL7075"",""mesh_mm"":8,""thickness_mm"":4.67}","{""max_stress_MPa"":180.9,""safety_factor"":3.11}",Marcus Bell,3.25
+CAE-00011,PART-03402,ABAQUS,2024-02-10,,"{""max_stress_MPa"":380.8,""safety_factor"":1.83}",Priya Natarajan,4.21
+CAE-00012,PART-03702,NASTRAN,2022-02-12,,"{""max_stress_MPa"":91.1,""safety_factor"":2.04}",Chen Wei,9.57
+CAE-00013,PART-02399,LS-DYNA,2023-04-27,"{""load_kN"":39.7,""material"":""HSLA-340"",""mesh_mm"":8,""thickness_mm"":4.84}","{""max_stress_MPa"":322.4,""safety_factor"":1.4}",Tomasz Wieczorek,2.33
+CAE-00014,PART-01767,STAR-CCM+,2025-11-23,"{""load_kN"":46.5,""material"":""PA66-GF30"",""mesh_mm"":5,""thickness_mm"":4.71}","{""dT_K"":14.3,""drag_cd"":0.301}",Oliver Grant,11.06
+CAE-00015,PART-03293,STAR-CCM+,2025-11-15,"{""load_kN"":6.1,""material"":""Boron Steel"",""mesh_mm"":3,""thickness_mm"":5.66}","{""dT_K"":7.2,""drag_cd"":0.297}",Sunita Iyer,2.39
+CAE-00016,PART-02843,LS-DYNA,2022-12-03,,"{""max_stress_MPa"":258.1,""safety_factor"":1.49}",Marcus Bell,1.05
+CAE-00017,PART-03567,NASTRAN,2026-04-14,"{""load_kN"":2.3,""material"":""HSLA-340"",""mesh_mm"":5,""thickness_mm"":4.75}","{""max_stress_MPa"":234.8,""safety_factor"":1.79}",Fatima Rahimi,1.66
+CAE-00018,PART-03449,NASTRAN,2022-11-21,"{""load_kN"":59.5,""material"":""Boron Steel"",""mesh_mm"":2,""thickness_mm"":3.37}","{""max_stress_MPa"":283.3,""safety_factor"":0.93}",Oliver Grant,3.38
+CAE-00019,PART-03112,ABAQUS,2025-04-22,"{""load_kN"":35.5,""material"":""DP600"",""mesh_mm"":8,""thickness_mm"":3.7}","{""max_stress_MPa"":214.3,""safety_factor"":0.99}",Sunita Iyer,1.62
+CAE-00020,PART-02768,NASTRAN,2023-05-22,"{""load_kN"":57.0,""material"":""HSLA-340"",""mesh_mm"":5,""thickness_mm"":3.83}","{""max_stress_MPa"":288.7,""safety_factor"":1.03}",Diego Alvarez,20.4

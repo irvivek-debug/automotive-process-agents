@@ -1,0 +1,14 @@
+metric: warranty cost
+drivers:
+  - id: claims_on_hold
+    question: Which held claims need a pay or reject decision?
+    sql: sql/warranty/claims_on_hold.sql
+    guard: A hold is a rule firing. It is not proof that the claim is wrong.
+  - id: cost_by_failure_code
+    question: Which failure codes cost the most?
+    sql: sql/warranty/cost_by_failure_code.sql
+    guard: One code can have several causes. Read it with the failure mode before naming one.
+  - id: claims_per_100_vehicles
+    question: Which vehicle program has the most claims for its size?
+    sql: sql/warranty/claims_per_100_vehicles.sql
+    guard: Older programs have had more time to collect claims.

@@ -1,0 +1,6 @@
+openpyxl
+pytest
+numpy
+pandas
+pyarrow
+pyyaml

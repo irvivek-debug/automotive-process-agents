@@ -1,0 +1,8 @@
+dealer_id,name,city,region,monthly_sales_target,floorplan_limit
+DEAL-001,Apex EV Chicago,Chicago,Midwest,45,10000000.0
+DEAL-002,Pacifica Motors San Jose,San Jose,West Coast,65,15000000.0
+DEAL-003,Metropolitan Auto NY,New York,Northeast,55,12500000.0
+DEAL-004,Lone Star EV Austin,Austin,South,50,11000000.0
+DEAL-005,Bavarian Electro Munich,Munich,Europe-Central,40,9500000.0
+DEAL-006,Cote d'Azur Prestige Nice,Nice,Europe-South,25,7500000.0
+DEAL-007,Seine Electric Paris,Paris,Europe-West,35,9000000.0

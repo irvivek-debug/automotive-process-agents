@@ -1,0 +1,54 @@
+# Each number is defined here once. Genie, dashboards and SQL all read the same definition.
+warranty_metrics:
+  source: claim_facts
+  comment: Warranty claims, one row per claim. Money is the approved amount.
+  dimensions:
+    - {name: claim_month, expr: "date_trunc('MONTH', claim_date)", comment: Month the claim was dated}
+    - {name: program, expr: program_id}
+    - {name: plant, expr: plant_id}
+    - {name: trim, expr: trim_name}
+    - {name: failure_code, expr: defect_code}
+    - {name: audit_result, expr: audit_decision}
+  measures:
+    - {name: claim_count, expr: COUNT(1)}
+    - {name: claim_cost, expr: SUM(approved_amount), comment: Approved amount in the data's currency}
+    - {name: vehicles_with_claims, expr: COUNT(DISTINCT vin)}
+    - {name: cost_per_claim, expr: "try_divide(MEASURE(claim_cost), MEASURE(claim_count))"}
+    - {name: held_cost, expr: SUM(approved_amount) FILTER (WHERE audit_decision = 'AUDIT_HOLD')}
+supplier_recovery_metrics:
+  source: recovery_facts
+  comment: Warranty money claimed back from suppliers.
+  dimensions:
+    - {name: claim_month, expr: "date_trunc('MONTH', claim_date)"}
+    - {name: supplier, expr: supplier_code}
+    - {name: recovery_status, expr: status}
+    - {name: evidence, expr: evidence_quality}
+  measures:
+    - {name: recovery_claims, expr: COUNT(1)}
+    - {name: claimed_amount, expr: SUM(claim_amount)}
+    - {name: recovered_total, expr: SUM(recovered_amount)}
+    - {name: recovery_rate, expr: "try_divide(MEASURE(recovered_total), MEASURE(claimed_amount))", comment: Pending claims count as not recovered}
+torque_metrics:
+  source: torque_facts
+  comment: Bolt tightening results, one row per bolt.
+  dimensions:
+    - {name: reading_date, expr: reading_date}
+    - {name: plant, expr: plant_id}
+    - {name: line, expr: line_id}
+    - {name: station, expr: station_id}
+  measures:
+    - {name: readings, expr: COUNT(1)}
+    - {name: failed_readings, expr: count_if(status = 'FAIL')}
+    - {name: failed_per_1000, expr: "1000 * try_divide(MEASURE(failed_readings), MEASURE(readings))"}
+    - {name: mean_offset_nm, expr: AVG(actual_torque - target_torque)}
+change_metrics:
+  source: change_facts
+  comment: Engineering change requests, one row per request.
+  dimensions:
+    - {name: raised_month, expr: "date_trunc('MONTH', raised_on)"}
+    - {name: reason, expr: reason_category}
+    - {name: request_state, expr: state}
+  measures:
+    - {name: requests, expr: COUNT(1)}
+    - {name: open_requests, expr: "count_if(state IN ('SUBMITTED', 'IN_REVIEW', 'CCB_SCHEDULED'))"}
+    - {name: mean_cycle_days, expr: AVG(cycle_time_days), comment: Closed requests only}

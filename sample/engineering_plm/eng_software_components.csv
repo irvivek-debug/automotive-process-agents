@@ -1,0 +1,13 @@
+swc_id,name,ecu,version,release_cadence_days,asil
+SWC-001,BMS-1,ECU-INV,2.8.17,14,QM
+SWC-002,ThermalMgr-2,ECU-INV,2.5.7,14,A
+SWC-003,Gateway-3,ECU-TMS,2.9.5,14,QM
+SWC-004,ADAS-Perception-4,ECU-TMS,4.7.11,14,A
+SWC-005,BMS-5,ECU-TMS,3.8.16,14,D
+SWC-006,BodyCtrl-6,ECU-BMS,1.3.10,14,C
+SWC-007,ADAS-Perception-7,ECU-BCM,2.4.11,14,C
+SWC-008,BodyCtrl-8,ECU-BCM,3.2.14,14,D
+SWC-009,BMS-9,ECU-TMS,1.6.1,14,D
+SWC-010,InverterCtrl-10,ECU-BMS,3.7.9,14,D
+SWC-011,ThermalMgr-11,ECU-ADAS,1.6.8,14,B
+SWC-012,ADAS-Perception-12,ECU-ADAS,2.7.7,14,A

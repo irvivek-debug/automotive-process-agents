@@ -1,0 +1,10 @@
+metric: bolts tightened within limits
+drivers:
+  - id: torque_failures_by_station
+    question: Which station has the most torque failures?
+    sql: sql/quality/torque_failures_by_station.sql
+    guard: Pass or fail comes from the tool. The tolerance itself is not in this data, so Cpk cannot be worked out.
+  - id: failed_torque_then_claim
+    question: Did vehicles with a failed bolt come back with warranty claims?
+    sql: sql/quality/failed_torque_then_claim.sql
+    guard: A claim on the same vehicle does not prove that the bolt caused it.

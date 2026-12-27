@@ -1,0 +1,79 @@
+resources:
+  genie_spaces:
+    quality_and_engineering:
+      title: Plant quality and engineering change
+      description: Bolt tightening results and engineering change requests. Made-up data.
+      warehouse_id: ${var.warehouse_id}
+      serialized_space:
+        version: 2
+        config:
+          sample_questions:
+          - id: 831de023179dc85726728c9cb951853d
+            question:
+            - Which station has the most torque failures?
+          - id: 9c49645d7ae77964f59090739afe5350
+            question:
+            - How many change requests are open?
+          - id: ee62636ca3035899ae012563cc3318ed
+            question:
+            - How long does a change request take, by reason?
+        data_sources:
+          tables:
+          - identifier: ${var.catalog}.${var.schema}.change_facts
+          - identifier: ${var.catalog}.${var.schema}.torque_facts
+          metric_views:
+          - identifier: ${var.catalog}.${var.schema}.change_metrics
+          - identifier: ${var.catalog}.${var.schema}.torque_metrics
+        instructions:
+          text_instructions:
+          - id: 795af27805a8b345ef0c352c644e6f15
+            content:
+            - 'The data is made up. Say so if someone asks whether it is real.
+
+              '
+            - 'Use torque_metrics for bolt tightening and change_metrics for change requests.
+
+              '
+            - 'The tolerance is not in the data, so Cpk cannot be worked out. Say so if asked.
+
+              '
+            - 'Open change requests are SUBMITTED, IN_REVIEW and CCB_SCHEDULED.
+
+              '
+            - 'You can read only. For decisions, point people to the open_proposals view.
+
+              '
+          example_question_sqls:
+          - id: dee832aaaf8fba9c16bae7832bedca67
+            question:
+            - How long does a change request take, by reason?
+            sql:
+            - SELECT reason, MEASURE(requests) AS requests, MEASURE(mean_cycle_days) AS mean_days FROM ${var.catalog}.${var.schema}.change_metrics
+              GROUP BY ALL ORDER BY mean_days DESC
+          - id: e4924b63c3f6d462c8555660f56cde29
+            question:
+            - Which station has the most torque failures?
+            sql:
+            - SELECT station, MEASURE(readings) AS readings, MEASURE(failed_readings) AS failed, MEASURE(failed_per_1000) AS failed_per_1000 FROM
+              ${var.catalog}.${var.schema}.torque_metrics GROUP BY ALL ORDER BY failed DESC
+          sql_functions:
+          - id: 99cbb9456d6bb35a74c7bc8131c011e4
+            identifier: ${var.catalog}.${var.schema}.vehicle_history
+        benchmarks:
+          questions:
+          - id: 2016c78ae4e989ad0ae2225af6fbb295
+            question:
+            - Which station has the most torque failures?
+            answer:
+            - format: SQL
+              content:
+              - SELECT station, MEASURE(readings) AS readings, MEASURE(failed_readings) AS failed, MEASURE(failed_per_1000) AS failed_per_1000
+                FROM ${var.catalog}.${var.schema}.torque_metrics GROUP BY ALL ORDER BY failed DESC
+          - id: d405091dfecc56e692e04eba7278fab0
+            question:
+            - How long does a change request take, by reason?
+            answer:
+            - format: SQL
+              content:
+              - SELECT reason, MEASURE(requests) AS requests, MEASURE(mean_cycle_days) AS mean_days FROM ${var.catalog}.${var.schema}.change_metrics
+                GROUP BY ALL ORDER BY mean_days DESC

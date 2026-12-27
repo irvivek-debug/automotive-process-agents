@@ -1,0 +1,21 @@
+failure_mode_id,part_id,description,dtc_codes,severity,occurrence,detection,rpn,first_seen_program_id,first_seen_on,prior_failure_mode_id,root_cause_owner,lessons_captured,base_hazard_per_vehicle_month
+FM-0001,PART-001,"75kWh Lithium-Iron Battery Pack: thermal propagation after under-torqued module fastening (LINE-B, BATT-OCT-25B)","[""P0A7F""]",9,8,7,504,PROG-001,2025-10-20,,MANUFACTURING,0,0.01262
+FM-0002,PART-008,800V Silicon Carbide Inverter: cooling loop inefficiency at inverter cold plate,"[""P1A10""]",10,9,5,450,PROG-001,2025-11-02,,OEM_DESIGN,0,0.00789
+FM-0003,PART-01857,Roof Bow Assembly 263: hinge bushing wear causing door sag,"[""B1C40""]",6,9,4,216,PROG-001,2025-08-08,,SUPPLIER,0,0.01299
+FM-0004,PART-01895,Resolver Assembly 991: resolver signal dropout above 9k rpm,"[""P0A3F"",""P0A40""]",9,9,5,405,PROG-001,2025-08-14,,OEM_DESIGN,0,0.00893
+FM-0005,PART-01876,ADAS Perception Stack Assembly 543: BMS state-of-charge drift after OTA,"[""P0A80"",""U3000""]",6,9,5,270,PROG-001,2025-08-25,,MANUFACTURING,1,0.00713
+FM-0006,PART-01771,Cell Group Assembly 816: thermal propagation between cells,"[""P0A7F"",""P0AFA""]",9,5,5,225,PROG-001,2025-08-22,,SUPPLIER,0,0.01342
+FM-0007,PART-01725,Stator Assembly 950: resolver signal dropout above 9k rpm,"[""P0A3F"",""P0A40""]",8,6,3,144,PROG-001,2025-08-30,,MANUFACTURING,1,0.00868
+FM-0008,PART-01273,Valve Manifold Assembly 578: heat pump compressor stall,"[""B1A70"",""P0A93""]",9,8,3,216,PROG-001,2025-10-05,,MANUFACTURING,0,0.01196
+FM-0009,PART-01449,Hinge Assembly Assembly 406: hinge bushing wear causing door sag,"[""B1C40""]",10,7,6,420,PROG-001,2025-08-22,,OEM_DESIGN,1,0.00817
+FM-0010,PART-01227,Clip Assembly 156: flange bolt relaxation after thermal cycling,"[""C0A11""]",8,7,6,336,PROG-001,2025-09-02,,OEM_DESIGN,1,0.01351
+FM-0011,PART-01905,Rear Subframe Assembly 441: weld seam fatigue at mount bracket,"[""C1A00""]",6,9,4,216,PROG-001,2025-08-30,,SUPPLIER,1,0.01379
+FM-0012,PART-01500,Flange Bolt M10 Assembly 567: flange bolt relaxation after thermal cycling,"[""C0A11""]",6,6,6,216,PROG-001,2025-09-10,,MANUFACTURING,0,0.01113
+FM-0013,PART-01142,Latch Assembly 492: hinge bushing wear causing door sag,"[""B1C40""]",8,8,4,256,PROG-001,2025-09-05,,SUPPLIER,0,0.01111
+FM-0014,PART-01712,Valve Manifold Assembly 455: coolant loop cavitation under high load,"[""P1A10"",""P0A81""]",9,5,8,360,PROG-001,2025-09-09,,MANUFACTURING,1,0.00939
+FM-0015,PART-01761,Latch Assembly 375: hinge bushing wear causing door sag,"[""B1C40""]",6,7,3,126,PROG-001,2025-09-12,,SUPPLIER,0,0.01401
+FM-0016,PART-01352,Rivet Nut Assembly 176: flange bolt relaxation after thermal cycling,"[""C0A11""]",8,6,4,192,PROG-001,2025-09-04,,SUPPLIER,1,0.00715
+FM-0017,PART-01751,Inverter Interface Assembly 276: resolver signal dropout above 9k rpm,"[""P0A3F"",""P0A40""]",9,7,7,441,PROG-001,2025-10-08,,MANUFACTURING,1,0.01065
+FM-0018,PART-01802,Cell Group Assembly 262: thermal propagation between cells,"[""P0A7F"",""P0AFA""]",6,7,8,336,PROG-001,2025-08-25,,SUPPLIER,1,0.01421
+FM-0019,PART-01831,Heat Pump Compressor Assembly 998: heat pump compressor stall,"[""B1A70"",""P0A93""]",7,4,4,112,PROG-001,2025-09-09,,OEM_DESIGN,1,0.01383
+FM-0020,PART-01471,Inverter Control SW Assembly 406: inverter control SW watchdog reset,"[""U0111"",""P0A5F""]",9,8,3,216,PROG-001,2025-10-03,,SUPPLIER,0,0.01202

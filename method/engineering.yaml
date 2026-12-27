@@ -1,0 +1,14 @@
+metric: engineering change delay
+drivers:
+  - id: open_change_requests
+    question: How long have open change requests been waiting?
+    sql: sql/engineering/open_change_requests.sql
+    guard: Age runs to the newest request in the data, not to today.
+  - id: repeat_failures
+    question: Which failures came back from an earlier program with no lesson recorded?
+    sql: sql/engineering/repeat_failures.sql
+    guard: No lesson in the system may mean that nobody typed it in.
+  - id: unresolved_change_impacts
+    question: Which change orders still have affected parts nobody has dealt with?
+    sql: sql/engineering/unresolved_change_impacts.sql
+    guard: Rejected change orders can also carry open impacts. Check the state first.

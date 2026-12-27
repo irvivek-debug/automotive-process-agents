@@ -1,0 +1,7 @@
+metric: vehicles with hot battery cells
+drivers:
+  - id: hot_battery_cells
+    question: Which vehicles reported a battery cell above the limit?
+    sql: sql/vehicles/hot_battery_cells.sql
+    params: {limit_c: 60.0}
+    guard: The limit is an example. The battery safety owner must set the real one.

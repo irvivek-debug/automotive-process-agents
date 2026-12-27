@@ -1,0 +1,5 @@
+program_id,program_code,name,segment,market_focus,target_launch_date
+PROG-001,AETHER-S,Aether Sedan,Premium EV Sedan,Global Metro,2025-06-01
+PROG-002,TITAN-X,Titan SUV,Full-Size Family EV SUV,North America,2025-08-15
+PROG-003,VULCAN-GT,Vulcan GT,High-Performance EV Sports Coupe,Europe / Middle East,2025-11-01
+PROG-004,ZEPHYR-VAN,Zephyr Van,Electric Fleet Last-Mile Cargo Van,North America / EU,2026-09-01

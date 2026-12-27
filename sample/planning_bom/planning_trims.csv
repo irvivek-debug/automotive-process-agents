@@ -1,0 +1,9 @@
+trim_id,program_id,trim_name,battery_capacity_kwh,electric_range_mi,motor_layout,base_msrp
+TRIM-001,PROG-001,Base,75.0,280,RWD,49990.0
+TRIM-002,PROG-001,Long Range,95.0,370,AWD,58990.0
+TRIM-003,PROG-001,Performance,95.0,320,Dual-Motor AWD,68990.0
+TRIM-004,PROG-002,Comfort,100.0,300,RWD,64990.0
+TRIM-005,PROG-002,Adventure AWD,120.0,350,Quad-Motor AWD,74990.0
+TRIM-006,PROG-003,Standard,85.0,240,RWD,89990.0
+TRIM-007,PROG-003,Track Special,105.0,310,AWD,119990.0
+TRIM-008,PROG-004,Fleet Standard,80.0,180,RWD,42990.0

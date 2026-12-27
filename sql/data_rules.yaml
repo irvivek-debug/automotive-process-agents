@@ -1,0 +1,12 @@
+must_have_rows: [mfg_vehicles, mfg_torque_logs, warranty_claims, warranty_claim_audits, supplier_recovery, supply_shipments, supply_suppliers, eng_change_requests, eng_eco_ext, eng_change_impacts, eng_failure_modes, claim_failure_attribution, connected_telemetry]
+keys:
+  - {child: warranty_claims.vin, parent: mfg_vehicles.vin}
+  - {child: warranty_claim_audits.claim_id, parent: warranty_claims.claim_id}
+  - {child: mfg_torque_logs.vin, parent: mfg_vehicles.vin}
+  - {child: mfg_vehicles.trim_id, parent: planning_trims.trim_id}
+  - {child: supplier_recovery.claim_id, parent: warranty_claims.claim_id}
+  - {child: supplier_recovery.failure_mode_id, parent: eng_failure_modes.failure_mode_id}
+  - {child: claim_failure_attribution.claim_id, parent: warranty_claims.claim_id}
+  - {child: supply_shipments.supplier_id, parent: supply_suppliers.supplier_id}
+  - {child: eng_change_impacts.eco_id, parent: eng_eco_ext.eco_id}
+  - {child: connected_telemetry.vin, parent: mfg_vehicles.vin}

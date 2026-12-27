@@ -1,0 +1,7 @@
+data/*.db
+data/shadow_crosswalks/
+data/engineering_gen_intent.json
+__pycache__/
+.venv/
+.databricks/
+spark-warehouse/

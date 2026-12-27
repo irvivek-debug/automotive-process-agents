@@ -1,0 +1,21 @@
+customer_id,name,email,phone,credit_score,country,lifecycle_stage
+CUST-001,Sophia Martinez Smith,sophia.martinez.smith@example.com,+1-504-206-2705,605,USA,LEAD
+CUST-002,Emma Watson Taylor,emma.watson.taylor@example.com,+1-325-237-5336,722,USA,OWNER
+CUST-003,Isabella Rossi Hernandez,isabella.rossi.hernandez@example.com,+1-427-475-6791,749,USA,RESERVED
+CUST-004,Sophia Martinez Miller,sophia.martinez.miller@example.com,+1-910-389-7123,746,USA,OWNER
+CUST-005,Viktor Ivanov Wilson,viktor.ivanov.wilson@example.com,+1-791-943-1906,813,USA,REPEATED_BUYER
+CUST-006,Elena Petrova Smith,elena.petrova.smith@example.com,+1-972-793-1096,789,USA,REPEATED_BUYER
+CUST-007,Clara Oswald Garcia,clara.oswald.garcia@example.com,+1-245-903-6585,646,Germany,OWNER
+CUST-008,Marcus Vance Miller,marcus.vance.miller@example.com,+1-918-457-7398,669,USA,LEAD
+CUST-009,Ryan Reynolds Gonzalez,ryan.reynolds.gonzalez@example.com,+1-754-274-7349,629,USA,LEAD
+CUST-010,Ava Thompson Johnson,ava.thompson.johnson@example.com,+1-360-903-9311,798,USA,OWNER
+CUST-011,Ethan Hunt Thomas,ethan.hunt.thomas@example.com,+1-305-781-8993,837,USA,LEAD
+CUST-012,Chloe Dubois Johnson,chloe.dubois.johnson@example.com,+1-402-970-6632,656,USA,REPEATED_BUYER
+CUST-013,Elena Petrova Miller,elena.petrova.miller@example.com,+1-404-865-7192,843,Germany,LEAD
+CUST-014,Ava Thompson Davis,ava.thompson.davis@example.com,+1-507-422-9428,693,USA,LEAD
+CUST-015,Viktor Ivanov Wilson,viktor.ivanov.wilson@example.com,+1-616-982-7453,824,USA,REPEATED_BUYER
+CUST-016,Sophia Martinez Wilson,sophia.martinez.wilson@example.com,+1-589-928-1224,728,USA,RESERVED
+CUST-017,Alexander Wright Martinez,alexander.wright.martinez@example.com,+1-561-786-7217,819,USA,RESERVED
+CUST-018,Sophia Martinez Rodriguez,sophia.martinez.rodriguez@example.com,+1-476-426-1421,800,Germany,OWNER
+CUST-019,Chloe Dubois Smith,chloe.dubois.smith@example.com,+1-790-403-2151,679,USA,LEAD
+CUST-020,Sophia Martinez Johnson,sophia.martinez.johnson@example.com,+1-863-744-7293,601,France,OWNER

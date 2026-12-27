@@ -1,0 +1,12 @@
+case_id,customer_id,category,complaint_text,sentiment_score,status
+CASE-00000499,CUST-201,VEHICLE_THERMAL_ALERT,My dashboard is constantly showing a battery heating warning during charging. Please advise.,-0.85,OPEN
+CASE-00000427,CUST-134,VEHICLE_THERMAL_ALERT,My dashboard is constantly showing a battery heating warning during charging. Please advise.,-0.85,OPEN
+CASE-00000414,CUST-326,VEHICLE_THERMAL_ALERT,My dashboard is constantly showing a battery heating warning during charging. Please advise.,-0.85,OPEN
+CASE-00000424,CUST-252,VEHICLE_THERMAL_ALERT,My dashboard is constantly showing a battery heating warning during charging. Please advise.,-0.85,OPEN
+CASE-00000459,CUST-307,VEHICLE_THERMAL_ALERT,My dashboard is constantly showing a battery heating warning during charging. Please advise.,-0.85,OPEN
+CASE-00000482,CUST-215,VEHICLE_THERMAL_ALERT,My dashboard is constantly showing a battery heating warning during charging. Please advise.,-0.85,OPEN
+CASE-00000456,CUST-321,VEHICLE_THERMAL_ALERT,My dashboard is constantly showing a battery heating warning during charging. Please advise.,-0.85,OPEN
+CASE-00000472,CUST-333,VEHICLE_THERMAL_ALERT,My dashboard is constantly showing a battery heating warning during charging. Please advise.,-0.85,OPEN
+CASE-00000447,CUST-264,VEHICLE_THERMAL_ALERT,My dashboard is constantly showing a battery heating warning during charging. Please advise.,-0.85,OPEN
+CASE-00000469,CUST-014,VEHICLE_THERMAL_ALERT,My dashboard is constantly showing a battery heating warning during charging. Please advise.,-0.85,OPEN
+CASE-00000465,CUST-440,VEHICLE_THERMAL_ALERT,My dashboard is constantly showing a battery heating warning during charging. Please advise.,-0.85,OPEN

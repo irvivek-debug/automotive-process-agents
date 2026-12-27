@@ -1,0 +1,8 @@
+supplier_id,supplier_code,name,tier_level,country,financial_risk_score
+SUPP-VOLT,SUPP-VOLT,Volt Storage Corp,1,USA,0.15
+SUPP-CELLX,SUPP-CELLX,CellX Technologies,1,Japan,0.22
+SUPP-ROTARY,SUPP-ROTARY,Rotary Drive Motors,1,Germany,0.08
+SUPP-ALUM,SUPP-ALUM,Apex Aluminum Alloys,2,Canada,0.31
+SUPP-STEELEX,SUPP-STEELEX,SteelEx Structures,2,USA,0.18
+SUPP-INDUCT,SUPP-INDUCT,Inductance Power Corp,1,South Korea,0.12
+SUPP-IONIC,SUPP-IONIC,Ionic Technologies GmbH,1,Germany,0.05
