@@ -51,3 +51,7 @@ The simulator writes nine SQLite databases (about 18 MB) to `data/`. Run the fir
 The company, customers, vehicles and suppliers are made up. The one real source is `data/nhtsa_odi_cache.json`: 404 public complaints from the US National Highway Traffic Safety Administration.
 
 Process codes follow the APQC Process Classification Framework, version 7.2.2. Get the framework itself from APQC.
+
+## Licence
+
+Apache License 2.0, see `LICENSE`. It does not cover the complaints in `data/nhtsa_odi_cache.json`, which are US government records, or the APQC process codes and names, which belong to APQC.
